@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Bootstrap Lightbox CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.3.0/ekko-lightbox.min.css"/>
+  <!-- Animate.css for animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Big Dream</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .flash-news {
+      width: 100%;
+      background: #222;
+      color: #fff;
+      padding: 12px 0;
+      font-size: 1.1em;
+      overflow: hidden;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      border-bottom: 2px solid #00bcd4;
+    }
+    .flash-news-text {
+      display: inline-block;
+      white-space: nowrap;
+      animation: flash-scroll 12s linear infinite;
+    }
+    @keyframes flash-scroll {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .dream-img {
+      float: left;
+      max-width: 180px;
+      width: 38vw;
+      margin-right: 22px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.09);
+    }
+    .thank-you {
+      margin-top: 30px;
+      font-weight: 500;
+      font-style: italic;
+      font-size: 1em;
+      color: #00bcd4;
+      text-align: right;
+    }
+    #about {
+      background: linear-gradient(90deg, #ffe259 0%, #ffa751 100%);
+      color: #222;
+      border-radius: 12px;
+      box-shadow: 0 2px 16px rgba(255,167,81,0.13);
+      padding: 1.5rem;
+    }
+    #about h1 {
+      color: #d35400;
+    }
+  </style>
+</head>
+<body>
+  <div class="flash-news">
+    <span class="flash-news-text">Flash News: Dream big, work hard, and make it happen! &nbsp;|&nbsp; Stay inspired every day! &nbsp;|&nbsp; Your journey starts now!</span>
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm" style="margin-top:48px;">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-primary" href="#home">Safwan</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container py-5" id="home">
+    <div class="row align-items-stretch animate__animated animate__fadeIn">
+      <div class="col-md-5 d-flex flex-column justify-content-center">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80" alt="Big Dream" class="dream-img img-fluid h-100 object-fit-cover mb-3" style="min-height:320px; max-height:100%; max-width:400px; margin:0 auto;" />
+      </div>
+      <div class="col-md-7 d-flex flex-column justify-content-center">
+        <h1 class="display-5 fw-bold text-primary mb-3">My Big Dream</h1>
+        <p>My big dream is to inspire the world through creativity and innovation. I want to build something that changes lives, helps people, and leaves a lasting impact on the future. Whether it's through technology, art, education, or leadership — I'm chasing a purpose bigger than myself.</p>
+        <p>My big dream is to make a meaningful impact on the world by using my talents, passion, and determination. I want to create something that inspires others — whether it's through innovation, art, education, or leadership. I dream of a future where I am not only successful in what I do, but also kind, compassionate, and helpful to those around me. I believe that with hard work, belief in myself, and the courage to keep going even when things get tough, I can turn this dream into a reality. This isn’t just about me — it’s about making the world a little better, one step at a time.</p>
+        <p>My big dream is to live a life filled with purpose, where I wake up each day excited to do what I love. I dream of building a future where I can grow, create, and inspire others along the way. I want to overcome challenges, learn from every experience, and stay true to who I am. No matter how big or small the steps may be, I believe every moment brings me closer to achieving something meaningful. My dream is not just a goal — it’s a journey I’m proud to be on.</p>
+        <p class="thank-you">Thanking you.</p>
+      </div>
+    </div>
+  </div>
+  <div class="container py-5 animate__animated animate__fadeIn" id="about" style="display:none;">
+    <h1 class="mb-3">About Me</h1>
+    <p class="lead">I am Safwan, studying 7th standard in Prime Public School, Adirampattinam.<br>
+      I know how to build websites using AI with Visual Studio Code.<br>
+      I am excited to learn new things and share my journey here!
+    </p>
+  </div>
+  <div class="container py-5 animate__animated animate__fadeIn" id="portfolio" style="display:none;">
+    <h1 class="mb-3">Portfolio</h1>
+    <p class="lead">Here you'll find a selection of my projects, achievements, and creative works.</p>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/34950/pexels-photo.jpg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 1">
+          <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 1" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/355465/pexels-photo-355465.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 2">
+          <img src="https://images.pexels.com/photos/355465/pexels-photo-355465.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 2" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/167964/pexels-photo-167964.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 3">
+          <img src="https://images.pexels.com/photos/167964/pexels-photo-167964.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 3" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 4">
+          <img src="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 4" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/248797/pexels-photo-248797.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 5">
+          <img src="https://images.pexels.com/photos/248797/pexels-photo-248797.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 5" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/355465/pexels-photo-355465.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 6">
+          <img src="https://images.pexels.com/photos/355465/pexels-photo-355465.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 6" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/167964/pexels-photo-167964.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 7">
+          <img src="https://images.pexels.com/photos/167964/pexels-photo-167964.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 7" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 8">
+          <img src="https://images.pexels.com/photos/210186/pexels-photo-210186.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 8" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/34950/pexels-photo.jpg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 9">
+          <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 9" />
+        </a>
+      </div>
+      <div class="col-6 col-md-4 col-lg-3">
+        <a href="https://images.pexels.com/photos/248797/pexels-photo-248797.jpeg?auto=compress&w=1200" data-bs-toggle="lightbox" data-gallery="portfolio-gallery" data-title="Portfolio 10">
+          <img src="https://images.pexels.com/photos/248797/pexels-photo-248797.jpeg?auto=compress&w=400" class="img-fluid rounded shadow-sm gallery-img" alt="Portfolio 10" />
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="container py-5 animate__animated animate__fadeIn" id="contact" style="display:none;">
+    <h1 class="mb-3">Contact</h1>
+  <p class="lead mb-2">Want to get in touch? Email me at <a href="https://mail.google.com/mail/?view=cm&fs=1&to=safwansharafudeen7@gmail.com" target="_blank" rel="noopener">safwansharafudeen7@gmail.com</a> or use the contact form coming soon.</p>
+    <p class="mb-2"><strong>Address:</strong> 21-A Middle Street, Adirampattinam</p>
+    <div class="ratio ratio-16x9 mb-3" style="max-width:500px;">
+      <iframe src="https://www.google.com/maps?&q=21-A+Middle+Street,+Adirampattinam,+Tamil+Nadu&hl=en&z=16&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+<!-- Scripts are loaded below -->
+  <!-- jQuery (required for Ekko Lightbox) -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Ekko Lightbox JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/5.3.0/ekko-lightbox.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Navigation logic to show/hide sections
+      const sections = ['home', 'about', 'portfolio', 'contact'];
+      const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          e.preventDefault();
+          const target = this.getAttribute('href').replace('#', '');
+          sections.forEach(id => {
+            const el = document.getElementById(id);
+            if (el) {
+              el.style.display = (id === target) ? 'block' : 'none';
+              if (id === target) {
+                el.classList.remove('animate__fadeIn');
+                void el.offsetWidth;
+                el.classList.add('animate__fadeIn');
+              }
+            }
+          });
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+      // Show home by default
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.style.display = (id === 'home') ? 'block' : 'none';
+        }
+      });
+      // Gallery lightbox
+      $(document).on('click', '[data-bs-toggle="lightbox"]', function(e) {
+        e.preventDefault();
+        if (typeof $.fn.ekkoLightbox === 'function') {
+          $(this).ekkoLightbox();
+        } else {
+          alert('Lightbox plugin failed to load.');
+        }
+      });
+    });
+  </script>
+<!-- End of file -->
